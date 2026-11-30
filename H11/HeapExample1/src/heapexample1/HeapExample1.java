@@ -65,6 +65,7 @@ public class HeapExample1 {
             System.out.print(heap[j]+ " ");
         }
         System.out.println();
+        System.out.println();
         
         Integer[] sorted = deleteHeap(heap);
           System.out.println("after deleted");
@@ -72,6 +73,7 @@ public class HeapExample1 {
             System.out.print(sorted[i] + " ");
         }
         System.out.println();
+
        
     }
     
